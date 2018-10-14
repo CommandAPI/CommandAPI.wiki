@@ -4,5 +4,5 @@ This wiki contains the documentation for the latest version of the CommandAPI (C
 
 For old documentation, view these documents:
 * CommandAPI Version 1.0 [documentation](https://github.com/JorelAli/1.13-Command-API/wiki/Documentation-for-v1.0)
-* CommandAPI Version 1.0 [documentation](https://github.com/JorelAli/1.13-Command-API/wiki/Documentation-for-v1.0)
-* CommandAPI Version 1.0 [documentation](https://github.com/JorelAli/1.13-Command-API/wiki/Documentation-for-v1.0)
+* CommandAPI Version 1.1 [documentation](https://github.com/JorelAli/1.13-Command-API/wiki/Documentation-for-v1.1)
+* CommandAPI Version 1.2 [documentation](https://github.com/JorelAli/1.13-Command-API/wiki/Documentation-for-v1.2)
