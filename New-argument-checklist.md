@@ -15,3 +15,4 @@ Here's the list of things that have to be done when adding a new argument `MyArg
   - `CommandAPICommandDSL.kt`
     - Make sure to add an entry to `CommandAPICommand.myArgument`
 - Write the documentation for the argument
+- Add an entry to `ArgumentTests` testing the argument. See [argument testing]() for more information on how to do that
