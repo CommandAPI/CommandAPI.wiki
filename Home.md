@@ -1,8 +1,5 @@
-Welcome to the 1.13-Command-API wiki!
+# CommandAPI contributor & developer documentation
 
-This wiki contains the documentation for the latest version of the CommandAPI (Currently Version 1.4)
-
-For old documentation, view these documents:
-* CommandAPI Version 1.0 [documentation](https://github.com/JorelAli/1.13-Command-API/wiki/Documentation-for-v1.0)
-* CommandAPI Version 1.1 [documentation](https://github.com/JorelAli/1.13-Command-API/wiki/Documentation-for-v1.1)
-* CommandAPI Version 1.2 [documentation](https://github.com/JorelAli/1.13-Command-API/wiki/Documentation-for-v1.2)
+> ## ⚠️ Important note
+>
+> This is _not_ the documentation for the CommandAPI! This is documentation reference information for the people that maintain the CommandAPI. If you're trying to use the CommandAPI, please view the public facing documentation available here: [commandapi.jorel.dev](https://commandapi.jorel.dev/)
