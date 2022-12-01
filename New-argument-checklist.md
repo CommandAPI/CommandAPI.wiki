@@ -14,5 +14,11 @@ Here's the list of things that have to be done when adding a new argument `MyArg
     - Make sure to add an entry to `ArgumentTree.myArgument`
   - `CommandAPICommandDSL.kt`
     - Make sure to add an entry to `CommandAPICommand.myArgument`
+  - Ensure all possible constructors are also added to the Kotlin DSL. For example, the `IntegerArgument` has three constructors which all need to be added to the Kotlin DSL:
+    ```java
+    IntegerArgument(String)
+    IntegerArgument(String, Integer)
+    IntegerArgument(String, Integer, Integer)
+    ```
 - Write the documentation for the argument
 - Add an entry to `ArgumentTests` testing the argument. See [argument testing]() (TODO: currently being written!) for more information on how to do that
