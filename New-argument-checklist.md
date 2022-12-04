@@ -21,4 +21,6 @@ Here's the list of things that have to be done when adding a new argument `MyArg
     IntegerArgument(String, Integer, Integer)
     ```
 - Write the documentation for the argument
+  - Add a new page for the argument
+  - Add the argument cast type to the argument casting page
 - Add an entry to `ArgumentTests` testing the argument. See [argument testing]() (TODO: currently being written!) for more information on how to do that
