@@ -8,6 +8,7 @@ Here's the list of things that have to be done when adding a new argument `MyArg
 - Add the entry to the `CommandAPIArgumentType` enum
 - Add Java examples for the documentation to `Examples.java`
 - Add Kotlin examples for the documentation to `Examples.kt`
+- Add Kotlin DSL examples for the documentation to `ExamplesKotlinDSL.kt`
 - Add the argument to the Kotlin DSL:
   - `CommandTreeDSL.kt`
     - Make sure to add an entry to `CommandTree.myArgument`
