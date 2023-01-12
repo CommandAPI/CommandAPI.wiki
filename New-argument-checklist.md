@@ -24,4 +24,4 @@ Here's the list of things that have to be done when adding a new argument `MyArg
 - Write the documentation for the argument
   - Add a new page for the argument
   - Add the argument cast type to the argument casting page
-- Add an entry to `ArgumentTests` testing the argument. See [argument testing]() (TODO: currently being written!) for more information on how to do that
+- Add an entry to `ArgumentTests` testing the argument. See [argument testing](../CommandAPI-Bukkit-testing-matrix#adding-argument-tests-to-the-testing-matrix) for more information on how to do that
