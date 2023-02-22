@@ -1,3 +1,3 @@
 # Sidebar
 
-- [Contributing](../Contributing)
+- [Contributing](../wiki/Contributing)
