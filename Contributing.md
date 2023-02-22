@@ -24,7 +24,7 @@ The CommandAPI makes up a number of subprojects:
   - CommandAPI JavaDocs
   - CommandAPI documentation examples
   - CommandAPI published documentation
-  - CommandAPI command visualizer
+  - [CommandAPI command visualizer](../wiki/CommandAPI-command-visualizer)
 - CommandAPI examples
 
 ## How do I submit changes?
