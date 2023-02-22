@@ -63,3 +63,13 @@ This submodule contains code specific to the plugin command converter which can 
 ### [commandapi-bukkit-shade](https://github.com/JorelAli/CommandAPI/tree/dev/dev/commandapi-platforms/commandapi-bukkit/commandapi-bukkit-shade)
 
 This submodule is a packaged version of all of the relevant dependencies required to use the CommandAPI. This compiles together `commandapi-core`, `commandapi-bukkit-core`, `commandapi-bukkit-nms` and `commandapi-bukkit-vh`
+
+### [commandapi-bukkit-test](https://github.com/JorelAli/CommandAPI/tree/dev/dev/commandapi-platforms/commandapi-bukkit/commandapi-bukkit-test)
+
+This submodule contains unit and integration tests of the CommandAPI for Bukkit. This uses a combination of [Mockito](https://site.mockito.org/), to mock NMS classes (such as `MinecraftServer`) and [MockBukkit](https://github.com/MockBukkit/MockBukkit) to mock various Minecraft versions. This lets us test the CommandAPI across all supported versions of Minecraft!
+
+Tests from `commandapi-bukkit-test` are also passed through to a code coverage tool to ensure the CommandAPI is well tested.
+
+### [commandapi-bukkit-vh](https://github.com/JorelAli/CommandAPI/tree/dev/dev/commandapi-platforms/commandapi-bukkit/commandapi-bukkit-vh)
+
+This submodule links all of the NMS implementations together with a switch, to let the CommandAPI figure out which NMS version to load at runtime. This is used in `commandapi-bukkit-shade` and `commandapi-bukkit-plugin`.
