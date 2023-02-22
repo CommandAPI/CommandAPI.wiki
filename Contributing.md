@@ -15,7 +15,7 @@ The CommandAPI makes up a number of subprojects:
 
 - CommandAPI annotation API
 - CommandAPI for various platforms
-  - CommandAPI for Bukkit
+  - [CommandAPI for Bukkit](../wiki/CommandAPI-for-Bukkit)
     - CommandAPI Bukkit plugin
     - CommandAPI Bukkit testing matrix
   - CommandAPI for Velocity
