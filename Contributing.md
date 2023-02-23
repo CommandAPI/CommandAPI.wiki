@@ -23,7 +23,7 @@ The CommandAPI makes up a number of subprojects:
 - CommandAPI documentation and website
   - CommandAPI JavaDocs
   - CommandAPI documentation examples
-  - CommandAPI published documentation
+  - [CommandAPI published documentation](../wiki/CommandAPI-published-documentation)
   - [CommandAPI command visualizer](../wiki/CommandAPI-command-visualizer)
 - CommandAPI examples
 
