@@ -7,20 +7,7 @@ commandapi-platforms
     ├── commandapi-bukkit-core
     ├── commandapi-bukkit-kotlin
     ├── commandapi-bukkit-nms
-    │   ├── commandapi-bukkit-1.15
-    │   ├── commandapi-bukkit-1.16.1
-    │   ├── commandapi-bukkit-1.16.2
-    │   ├── commandapi-bukkit-1.16.4
-    │   ├── commandapi-bukkit-1.16.5
-    │   ├── commandapi-bukkit-1.17
-    │   ├── commandapi-bukkit-1.17-common
-    │   ├── commandapi-bukkit-1.17.1
-    │   ├── commandapi-bukkit-1.18
-    │   ├── commandapi-bukkit-1.18.2
-    │   ├── commandapi-bukkit-1.19
-    │   ├── commandapi-bukkit-1.19-common
-    │   ├── commandapi-bukkit-1.19.1
-    │   ├── commandapi-bukkit-1.19.3
+    │   ├── commandapi-bukkit-x.x.x
     │   ├── commandapi-bukkit-nms-common
     │   └── commandapi-bukkit-nms-dependency
     ├── commandapi-bukkit-plugin
@@ -28,13 +15,9 @@ commandapi-platforms
     ├── commandapi-bukkit-test
     │   ├── commandapi-bukkit-kotlin-test
     │   ├── commandapi-bukkit-test-impl
-    │   ├── commandapi-bukkit-test-impl-1.13
-    │   ├── commandapi-bukkit-test-impl-1.16.5
-    │   ├── commandapi-bukkit-test-impl-1.17
-    │   ├── commandapi-bukkit-test-impl-1.18
-    │   ├── commandapi-bukkit-test-impl-1.19.2
+    │   ├── commandapi-bukkit-test-impl-x.x.x
     │   ├── commandapi-bukkit-test-tests
-    │   └── commandapi-bukkit-test-tests-1.18
+    │   └── commandapi-bukkit-test-tests-x.x.x
     └── commandapi-bukkit-vh
 ```
 
