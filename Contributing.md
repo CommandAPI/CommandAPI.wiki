@@ -21,7 +21,7 @@ The CommandAPI makes up a number of subprojects:
   - CommandAPI for Velocity
   - CommandAPI for Sponge
 - CommandAPI documentation and website
-  - CommandAPI JavaDocs
+  - [CommandAPI JavaDocs](../wiki/CommandAPI-JavaDocs)
   - CommandAPI documentation examples
   - [CommandAPI published documentation](../wiki/CommandAPI-published-documentation)
   - [CommandAPI command visualizer](../wiki/CommandAPI-command-visualizer)
