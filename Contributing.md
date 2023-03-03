@@ -31,11 +31,13 @@ The CommandAPI makes up a number of subprojects:
 
 To submit new changes, open a new [pull request](https://github.com/JorelAli/CommandAPI/pulls) to the `dev/dev` branch with a list of what you've done - please _do not_ open a pull request to the `master` branch!
 
-Pull requests should:
+Pull request checklist:
 
-- Have suitable commit messages that describes the changes in the commit.
-- Compile successfully (this will be checked automatically when a pull request is made).
-- Have been tested in a Minecraft server environment if necessary (e.g. the latest compatible version of Minecraft and using Spigot or Paper).
+- [ ] Does the pull request have suitable commit messages that describes the changes in the commit?
+- [ ] Does the CommandAPI compile successfully? (This will be checked automatically when a pull request is made)
+- [ ] Has this been tested in a Minecraft server environment if necessary (e.g. the latest compatible version of Minecraft and using Spigot or Paper).
+- [ ] Does this need unit tests, and if so, has unit tests been written for this pull request?
+- [ ] Does this need documentation, and if so, has documentation been written for this pull request?
 
 If the pull request is a new feature, some documentation for the feature should be provided in a new Markdown file in `docssrc/src` if the feature is relatively complex, requiring various steps to use the feature. If the feature is simple enough to explain with a few examples, please include these in your pull request description instead of creating a Markdown documentation file.
 
