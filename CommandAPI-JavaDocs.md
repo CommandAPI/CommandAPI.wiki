@@ -79,7 +79,7 @@ JorelAli currently hosts a fork of [Mojang/brigadier](https://github.com/Mojang/
     ```
 
 - Run Doxygen (e.g. via the graphical Doxywizard application, or otherwise). To use the graphical Doxywizard application (this is what I use):
-  - Download Doxygen from the [Doxygen: Downloads](https://www.doxygen.nl/download.html) page. On Windows, this is under "A binary distribution for Windows. All 64bit versions of Windows are supported". For other operating systems, they'll be under "Sources and Binaries"
+  - Download Doxygen from the [Doxygen: Downloads](https://www.doxygen.nl/download.html#srcbin) page. On Windows, this is under "A binary distribution for Windows. All 64bit versions of Windows are supported". For other operating systems, they'll be under "Sources and Binaries"
   - Run Doxygen's GUI (Doxywizard), then go to `File > Open...` and open the `Doxyfile` in the root of the CommandAPI repo
   - Go to the `Run` tab (next to `Wizard` and `Expert`)
   - Press the `Run doxygen` button:
