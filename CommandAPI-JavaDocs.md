@@ -28,28 +28,60 @@ public class MyClass<T extends List<String>> {
 
 This is currently a known issue on Dogyxen (see [here](https://github.com/doxygen/doxygen/issues/8495)) and development was done to rectify this (see [here](https://github.com/doxygen/doxygen/pull/8534)), but at the time of writing (Feb 2023) no further progress has been done on this issue.
 
+This issue can be circumvented using Doxygen's [`\cond` preprocessor command](https://www.doxygen.nl/manual/commands.html#cmdcond). By applying a `@cond` comment followed by a label, then a subsequent `@endcond` comment around generics, this issue can be avoided. An example of this can be found in e6f77968b97133d3739936abdd90fa58e1530b4e.
+
+For example, if you take this class parameterized with generics `T` and `U`, and the `U` generic extends another class, this will cause Doxygen to skip all methods declared in `MyClass`:
+
+```java
+public class MyClass<T, U extends SomeOtherClass<T>> {
+  ...
+}
+```
+
+You can fix this by adding the relevant `\cond` guards. By default, the CommandAPI uses the label `DOX`:
+
+```java
+public class MyClass<T, U
+/// @cond DOX
+extends SomeOtherClass<T>
+/// @endcond
+> {
+  ...
+}
+```
+
 ## Brigadier JavaDocs
 
-As the CommandAPI heavily depends on [Brigadier](https://github.com/Mojang/brigadier), the CommandAPI's JavaDocs also includes Brigadier's JavaDocs. JavaDocs for Brigadier were kindly written by [I-Al-Instannen](https://github.com/I-Al-Istannen) because the main Brigadier repository doesn't have any of their own JavaDocs.
+As the CommandAPI heavily depends on [Mojang/brigadier](https://github.com/Mojang/brigadier), the CommandAPI's JavaDocs also includes Brigadier's JavaDocs. JavaDocs for Brigadier were kindly written by [I-Al-Istannen](https://github.com/I-Al-Istannen) because the main Brigadier repository doesn't have any of their own JavaDocs.
+
+JorelAli currently hosts a fork of [Mojang/brigadier](https://github.com/Mojang/brigadier) which is up-to-date, and incorporates the changes from [I-Al-Istannen/brigadier](https://github.com/I-Al-Istannen/brigadier) which is compatible with Doxygen (it has the `@cond DOX` guards). The fork can be found a [JorelAli/brigadier-with-javadocs](https://github.com/JorelAli/brigadier-with-javadocs).
 
 ## Building the JavaDocs
 
 - If necessary, edit the global `Doxyfile` to have the correct paths. There are some directories which don't have generated documentation (primarily the NMS ones) which are specified in `EXCLUDE`.
 
-- Get I-Al-Istannen's fork of Brigadier:
+- Get JorelAli's fork of Brigadier:
 
   - Clone the fork with the following command:
 
     ```sh
-    git clone https://github.com/I-Al-Istannen/brigadier.git I-Al-Istannen/brigadier
+    git clone https://github.com/JorelAli/brigadier-with-javadocs
     ```
 
-  - Go to the `docs` checkout using the following command:
+  - Ensure the directory is in the right place relative to the CommandAPI project (See `Doxyfile` `INPUT` value, by default we assume it's in the directory above the CommandAPI's main directory):
 
-    ```sh
-    git checkout docs
+    ```
+    .
+    ├── CommandAPI
+    │   └── ...
+    └── brigadier-with-javadocs
+        └── ...
     ```
 
-  - Ensure the directory is in the right place relative to the CommandAPI project (See `Doxyfile` `INPUT` value, by default we assume it's in the directory above the CommandAPI's main directory)
-
-- Run Doxygen (e.g. via the graphical Doxywizard application)
+- Run Doxygen (e.g. via the graphical Doxywizard application, or otherwise). To use the graphical Doxywizard application (this is what I use):
+  - Download Doxygen from the [Doxygen: Downloads](https://www.doxygen.nl/download.html) page. On Windows, this is under "A binary distribution for Windows. All 64bit versions of Windows are supported". For other operating systems, they'll be under "Sources and Binaries"
+  - Run Doxygen's GUI (Doxywizard), then go to `File > Open...` and open the `Doxyfile` in the root of the CommandAPI repo
+  - Go to the `Run` tab (next to `Wizard` and `Expert`)
+  - Press the `Run doxygen` button:
+    
+    <img width="500" alt="image" src="https://github.com/JorelAli/CommandAPI/assets/4613171/23c9c82f-bcb8-444e-a7c1-8e25482b1b36">
