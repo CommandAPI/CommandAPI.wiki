@@ -189,3 +189,24 @@ From this, we can see that the `getPrimitiveType()`, `getArgumentType()` and `ge
 - Green lines: Code that was run
 - Red lines: Code that was not run
 - Yellow lines: Some code that was run, but had paths and some of the paths were not run
+
+## Loading code coverage test reports in your IDE (Eclipse)
+
+In Eclipse, you can import code coverage test reports and view them directly in your IDE.
+
+> I believe the instructions to do this in IntelliJ is as simple as going to `Run > Show Code Coverage Data`. For more info about code coverage in IntelliJ, see [Coverage in the Coverage tool window](https://www.jetbrains.com/help/idea/viewing-code-coverage-results.html#coverage-tool-window)
+
+JaCoCo generates a `jacoco.exec` file in `commandapi-platforms/commandapi-bukkit/commandapi-bukkit-test/commandapi-bukkit-test-tests/target/jacoco.exec`. In Eclipse, you can import this by:
+
+- Go to `Window > Show View > Other...`
+- Under `Java`, select `Coverage`. This will open the Coverage view
+- Right click in the coverage view and select `Import Session...`
+- Select the `jacoco.exec` file from the path above
+
+You now have code coverage reports in your IDE:
+
+<img width="569" alt="image" src="https://github.com/JorelAli/CommandAPI/assets/4613171/bd534df9-db7b-4374-a572-f6702c261d1e">
+
+> **Tip**
+>
+> To disable code coverage highlighting, press the grey "X" symbol ("Remove Active Session")
