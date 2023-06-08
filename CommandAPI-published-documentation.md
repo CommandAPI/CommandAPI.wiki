@@ -43,4 +43,12 @@ Or you can grab an executable from the GitHub Releases page [here](https://githu
 3. Go to the `docssrc` folder
 4. Run `mdbook build` (or `mdbook-fa6.exe build` or whatever your mdBook executable is called)
 
-The resulting documentation is found in `docs/X.X.X`, where `X.X.X` is specified in the `book.toml` file's `build-dir` in the `docssrc` folder.
+The resulting documentation is found in `docs/X.X.X/html`, where `X.X.X` is specified in the `book.toml` file's `build-dir` in the `docssrc` folder.
+
+## Publishing the CommandAPI's documentation
+
+Due to `mdbook-linkcheck` generating its own folder, we have to move some folders out of the way:
+
+1. Build the documentation using the instructions above
+2. Move the contents of `docs/X.X.X/html` to `docs/X.X.X`
+3. Delete the folders `docs/X.X.X/html` and `docs/X.X.X/linkcheck`
