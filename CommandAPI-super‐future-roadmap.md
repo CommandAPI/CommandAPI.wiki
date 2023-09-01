@@ -1,8 +1,26 @@
 Stuff I wanted, but isn't being worked on right now. Sorted by priority (top ones are the ones I want the most)
 
+- **Velocity support**
+
+  Obviously, this is being worked on at the moment and is currently scheduled for 10.0.0.
+
+- **Sponge support [#333](https://github.com/JorelAli/CommandAPI/issues/333)**
+
+  Support for [Sponge](https://spongepowered.org/).
+
 - **Command visualizer**
 
+  The Command Visualizer is a TypeScript side project that I was working on for the CommandAPI's plugin command conversion system. Conceptually, the idea would be that server owners can paste their CommandAPI's `config.yml` file directly into the system, it would parse the CommandAPI's command conversion and offer a user interface where server owners can test their commands right in the browser. Inspired by the [MiniMessageViewer](https://webui.advntr.dev/).
+
+  Work for this was started in [CommandAPI/docssrc/commandvisualizer](https://github.com/JorelAli/CommandAPI/tree/master/docssrc/commandvisualizer) and a placeholder for this feature is present on the [CommandAPI's homepage](https://commandapi.jorel.dev/). I never finished working on this.
+
 - **Fabric support [#308](https://github.com/JorelAli/CommandAPI/issues/308)**
+
+  Support for [Fabric](https://fabricmc.net/). The end goals with this is adding support for "true" custom arguments, which are custom arguments with client-side argument implementations, so you can have client side parsing as well. This was experimentally implemented with the [dev/regex-mod](https://github.com/JorelAli/CommandAPI/tree/dev/regex-mod) branch and the [JorelAli/MinecraftRegexArgumentMod](https://github.com/JorelAli/MinecraftRegexArgumentMod) repository. (As a bit of playing around and a proof of concept, I wrote a custom argument that could send over a class file in a packet to run arbitrary Java on a client's machine. This is not recommended by any means, but if you wanted to look at the code, I committed it [here](https://github.com/JorelAli/MinecraftRegexArgumentMod/blob/cust/src/main/java/dev/jorel/regexargmod/CustomArgumentType_1_18_R2.java)
+
+- **Forge support**
+
+  Support for [Forge](https://files.minecraftforge.net/net/minecraftforge/forge/). I know Forge is a bit less popular than Fabric at the moment, but Forge is still in active development and is keeping up-to-date with Minecraft releases.
 
 - **BungeeCord support [#67](https://github.com/JorelAli/CommandAPI/issues/67)**
 
@@ -10,4 +28,8 @@ Stuff I wanted, but isn't being worked on right now. Sorted by priority (top one
 
 - **Dynamically minimized CommandAPI for specific version support**
 
-  The idea being if you wanted to use the CommandAPI for a 1.20 server, but not a <1.19 server, there is no point having a chungus .jar file with a bunch of 1.15 - 1.19 NMS code. We can happy yeet those classes out of existence and the CommandAPI will run fine (by linking just to say, 1.20). It would be cool for the website to have a system whereby it can make a custom "user-specific stripped-down" version of the CommandAPI automatically and provide a custom download or something. Extending this to create a CommandAPI for a range of versions (e.g. 1.18 - 1.20) would be nice. Unfortunately, I can't see how this would work outside of just a general plugin download (e.g. I can't see how this would work with shading the CommandAPI)
+  The idea being if you wanted to use the CommandAPI for a 1.20 server, but not a <1.19 server, there is no point having a chungus .jar file with a bunch of 1.15 - 1.19 NMS code. We can happy yeet those classes out of existence and the CommandAPI will run fine (by linking just to say, 1.20).
+
+  It would be cool for the website to have a system whereby it can make a custom "user-specific stripped-down" version of the CommandAPI automatically and provide a custom download or something. Extending this to create a CommandAPI for a range of versions (e.g. 1.18 - 1.20) would be nice.
+
+  Unfortunately, I can't see how this would work outside of just a general plugin download (e.g. I can't see how this would work with shading the CommandAPI)
