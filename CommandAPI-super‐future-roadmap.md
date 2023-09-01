@@ -1,5 +1,14 @@
 Stuff [I](https://github.com/JorelAli) wanted, but isn't being worked on right now. Not sorted in any particular order.
 
+## Hard paper fork [#414](https://github.com/JorelAli/CommandAPI/issues/414)
+
+  The CommandAPI currently has lots of "if running on a paper server, then do this" code. It would be desirable for the CommandAPI to have its own paper plugin instead of having to support Spigot entirely.
+
+  In my mind, I envision that:
+
+  - BaseComponent arguments can be removed
+  - Using a [bootstrapper](https://docs.papermc.io/paper/dev/getting-started/paper-plugins#bootstrapper), it may be possible to avoid [double-loading datapacks](https://commandapi.jorel.dev/9.1.0/incompatibleversions.html?highlight=sequence#minecraft-version-116-and-beyond). In theory, the CommandAPI can register its commands in the bootstrapper, so they exist when datapacks load for the first time, so they pass first time. The only downside is this wouldn't be compatible with datapack reloading (we'd still be double-loading datapacks when using `/datapack reload`), but it would make startup a little bit cleaner.
+
 ## Velocity support
 
   Obviously, this is being worked on at the moment and is currently scheduled for 10.0.0.
