@@ -1,5 +1,9 @@
 Stuff [I](https://github.com/JorelAli) wanted, but isn't being worked on right now. Not sorted in any particular order.
 
+## GitHub Actions-powered documentation
+
+  The CommandAPI repository already uses GitHub Pages to host its primary website (i.e. https://commandapi.jorel.dev/) from the `docs/` directory. Documentation written in `docssrc` is manually moved to the `docs/` folder for a release. Documentation written on the `dev/dev` branch isn't readily viewable from the main CommandAPI homepage, but instead is available at [commandapi-live-docs.jorel.dev](https://commandapi-live-docs.jorel.dev/), which I host myself on my personal webserver. This simply runs a live mdBook server (using `mdbook serve`), looks for a GitHub push webwook and then runs `git pull`. It would be better and more maintainable to have all of this in a GitHub Action that could post the `dev/dev` docs, but I don't know if we can do something like that given that we're already publishing documentation from a specific location (i.e. the `docs/` directory)
+
 ## Hard paper fork [#414](https://github.com/JorelAli/CommandAPI/issues/414)
 
   The CommandAPI currently has lots of "if running on a paper server, then do this" code. It would be desirable for the CommandAPI to have its own paper plugin instead of having to support Spigot entirely.
