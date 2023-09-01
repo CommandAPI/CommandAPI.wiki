@@ -1,4 +1,4 @@
-Stuff [I](https://github.com/JorelAli) wanted, but isn't being worked on right now. Sorted by priority (top ones are the ones I want the most)
+Stuff [I](https://github.com/JorelAli) wanted, but isn't being worked on right now. Not sorted in any particular order.
 
 ## Velocity support
 
