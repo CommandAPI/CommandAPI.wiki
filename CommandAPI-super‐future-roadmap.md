@@ -1,5 +1,18 @@
 Stuff [I](https://github.com/JorelAli) wanted, but isn't being worked on right now. Not sorted in any particular order.
 
+## CommandAPI reference cleanup on reload
+
+The CommandAPI has always been known to be incompatible with `/reload`. To improve `/reload` compatibility, we should remove CommandAPI references in NMS when disabling. The CommandAPI stores objects that have references to CommandAPI-specific code. When performing a `/reload`, that specific code may be unloaded (either directly from the classpath, or otherwise via zip files) which can cause operations to fail when commands are run. As an example:
+
+- We register the command `/mybroadcast <message>[brigadier:string]`
+  - As a part of registration, we have a lambda (our executor) declared in our plugin's `.jar` file
+  - As a part of registration, we create a node in the NMS command dispatcher which calls our executor
+- We update our plugin `.jar` file (e.g. recompile and export directly to the `plugins/` folder
+- We run `/reload`
+- We run `/mybroadcast hello`. This _may_ call the old lambda, where the NMS command dispatcher points to an old version of our plugin `.jar` file, causing a zip file exception
+
+If, as a part of `onDisable()` (or otherwise), we traverse the NMS command dispatcher and remove all of the commands registered by the CommandAPI - don't worry, they'll be re-registered on `/reload` anyway!
+
 ## GitHub Actions-powered documentation
 
   The CommandAPI repository already uses GitHub Pages to host its primary website ([commandapi.jorel.dev](https://commandapi.jorel.dev/)) from the `docs/` directory. Documentation written in `docssrc` is manually moved to the `docs/` folder for a release. Documentation written on the `dev/dev` branch isn't readily viewable from the main CommandAPI homepage, but instead is available at [commandapi-live-docs.jorel.dev](https://commandapi-live-docs.jorel.dev/), which I host myself on my personal webserver. This simply runs a live mdBook server (using `mdbook serve`), looks for a GitHub push webwook and then runs `git pull`. It would be better and more maintainable to have all of this in a GitHub Action that could post the `dev/dev` docs, but I don't know if we can do something like that given that we're already publishing documentation from a specific location (i.e. the `docs/` directory)
