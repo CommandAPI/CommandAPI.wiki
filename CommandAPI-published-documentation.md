@@ -52,3 +52,35 @@ Due to `mdbook-linkcheck` generating its own folder, we have to move some folder
 1. Build the documentation using the instructions above
 2. Move the contents of `docs/X.X.X/html` to `docs/X.X.X`
 3. Delete the folders `docs/X.X.X/html` and `docs/X.X.X/linkcheck`
+
+## Linking to code in the CommandAPI's documentation
+
+The CommandAPI's documentation pulls in code written in `commandapi-documentation-code` to ensure we can have compile checks for code in the documentation. When adding code to `commandapi-documentation-code`:
+
+- **Use spaces, not tabs**
+- Sort methods in alphabetical order
+- Method names should match the page name
+- Anchors should also match the page name (capitalization/underscores etc. follow Java's variable style)
+- Anchors end with a number indication their position in the documentation
+
+Code written in the Markdown document can be written to support multiple languages by wrapping multiple code blocks in a `multi-pre` div. Multi-pre divs use normal code block conventions, except the language name should be followed by a comma and some text which will be used as the tab heading for that language. To add spaces in the tab text, use underscores. Code snippets are included using [mdBook's anchors for including portions of a file](https://rust-lang.github.io/mdBook/format/mdbook.html#including-portions-of-a-file).
+
+````md
+<div class="multi-pre">
+
+```java,Java
+{{#include ../../commandapi-documentation-code/src/main/java/dev/jorel/commandapi/examples/java/Examples.java:argumentLocations1}}
+```
+
+```kotlin,Kotlin
+{{#include ../../commandapi-documentation-code/src/main/kotlin/dev/jorel/commandapi/examples/kotlin/Examples.kt:argumentLocations1}}
+```
+
+```kotlin,Kotlin_DSL
+{{#include ../../commandapi-documentation-code/src/main/kotlin/dev/jorel/commandapi/examples/kotlin/ExamplesKotlinDSL.kt:argumentLocations1}}
+```
+
+</div>
+````
+
+<img alt="image" src="https://github.com/JorelAli/CommandAPI/assets/4613171/0e7324ba-c75c-4e75-b815-2011d6c44899">
