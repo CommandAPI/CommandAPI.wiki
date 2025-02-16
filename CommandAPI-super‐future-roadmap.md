@@ -7,7 +7,7 @@ The CommandAPI has always been known to be incompatible with `/reload`. To impro
 - We register the command `/mybroadcast <message>[brigadier:string]`
   - As a part of registration, we have a lambda (our executor) declared in our plugin's `.jar` file
   - As a part of registration, we create a node in the NMS command dispatcher which calls our executor
-- We update our plugin `.jar` file (e.g. recompile and export directly to the `plugins/` folder
+- We update our plugin `.jar` file (e.g. recompile and export directly to the `plugins/` folder)
 - We run `/reload`
 - We run `/mybroadcast hello`. This _may_ call the old lambda, where the NMS command dispatcher points to an old version of our plugin `.jar` file, causing a zip file exception
 
